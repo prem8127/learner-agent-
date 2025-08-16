@@ -1,0 +1,7 @@
+openai
+langchain
+langchain-community
+wikipedia
+wikipedia-api
+streamlit
+python-dotenv
